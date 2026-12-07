@@ -10,27 +10,27 @@
   <div class="flex gap-3">
     {{ with $podcast_links.youtube }}
       <a href="{{ . }}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('Podcast', 'Click', 'YouTube', '{{ $source }}')">
-        <img src="/assets/images/site/podcast-youtube-{{ $img_variant }}.svg" alt="Listen to podcast on YouTube" />
+        <img src="/assets/images/site/podcast-youtube-{{ $img_variant }}.svg" alt="Listen to podcast on YouTube" width="40" height="41" />
       </a>
     {{ end }}
     {{ with $podcast_links.spotify }}
       <a href="{{ . }}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('Podcast', 'Click', 'Spotify', '{{ $source }}')">
-        <img src="/assets/images/site/podcast-spotify-{{ $img_variant }}.svg" alt="Listen to podcast on Spotify" />
+        <img src="/assets/images/site/podcast-spotify-{{ $img_variant }}.svg" alt="Listen to podcast on Spotify" width="40" height="41" />
       </a>
     {{ end }}
     {{ with $podcast_links.apple }}
       <a href="{{ . }}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('Podcast', 'Click', 'Apple', '{{ $source }}')">
-        <img src="/assets/images/site/podcast-apple-{{ $img_variant }}.svg" alt="Listen to podcast on Apple" />
+        <img src="/assets/images/site/podcast-apple-{{ $img_variant }}.svg" alt="Listen to podcast on Apple" width="40" height="41" />
       </a>
     {{ end }}
     {{ with $podcast_links.amazon }}
       <a href="{{ . }}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('Podcast', 'Click', 'Amazon', '{{ $source }}')">
-        <img src="/assets/images/site/podcast-amazon-{{ $img_variant }}.svg" alt="Listen to podcast on Amazon music" />
+        <img src="/assets/images/site/podcast-amazon-{{ $img_variant }}.svg" alt="Listen to podcast on Amazon music" width="40" height="41" />
       </a>
     {{ end }}
     {{ with $podcast_links.rss }}
       <a href="{{ . }}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('Podcast', 'Click', 'RSS', '{{ $source }}')">
-        <img src="/assets/images/site/podcast-rss-{{ $img_variant }}.svg" alt="RSS Feed" />
+        <img src="/assets/images/site/podcast-rss-{{ $img_variant }}.svg" alt="RSS Feed" width="40" height="41" />
       </a>
     {{ end }}
   </div>
