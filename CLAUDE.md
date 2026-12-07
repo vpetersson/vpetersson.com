@@ -38,6 +38,7 @@ Hugo handles the entire build pipeline — no separate build step needed:
 - **TypeScript**: `assets/js/*.ts` → compiled via `js.Build` (esbuild)
 - **Concatenation**: Sass + Tailwind + native.css → single bundled CSS file
 - **Production**: minified + fingerprinted assets
+- **CSS loading**: `critical.css` is inlined, `main.scss` + Tailwind load render-blocking, `deferred.scss` + `native.css` load async. Anything visible on first paint (header, page headers, post/podcast bodies, about/speaking) must live in `main.scss`: styles that land late re-lay out the page and fail Core Web Vitals CLS. Fonts use metric-matched `* Fallback` faces in `critical.css`/`_design-tokens.scss` for the same reason; re-derive those numbers if a font changes.
 
 ## Content Structure
 
