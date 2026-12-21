@@ -18,6 +18,11 @@
   events:
     - type: press
       publication: invidis
+      title: "Screenly CEO Viktor Petersson on Cyberattacks: \"This is a Taste of 2027\""
+      date: "2026-12-21"
+      link: https://invidis.com/news/2026/12/screenly-ceo-viktor-petersson-on-the-cyberattacks-this-is-a-taste-of-2027/
+    - type: press
+      publication: invidis
       title: "Haynes Column: Cyber Threats Are Real, So Why Do So Few Digital Signage CMS Companies Have Strong Safeguards?"
       date: "2026-12-02"
       link: https://invidis.com/news/2026/12/haynes-column-cyber-threats-are-real-so-why-do-so-few-digital-signage-cms-companies-have-strong-safeguards/
